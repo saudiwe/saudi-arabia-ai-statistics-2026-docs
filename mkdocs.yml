@@ -1,0 +1,11 @@
+site_name: Saudi Arabia AI Statistics 2026
+site_description: Open dataset of 19 official AI indicators for Saudi Arabia (CC BY 4.0), compiled by SaudiWe.
+site_url: https://saudi-arabia-ai-statistics-2026.readthedocs.io/
+repo_url: https://github.com/saudiwe/saudi-arabia-ai-statistics-2026
+theme:
+  name: material
+nav:
+  - Overview: index.md
+  - Indicators: indicators.md
+  - Methodology & sources: methodology.md
+  - Cite this dataset: cite.md
